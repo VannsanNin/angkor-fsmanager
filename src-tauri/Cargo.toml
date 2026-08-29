@@ -1,0 +1,18 @@
+[package]
+name = "fsmanager"
+version = "0.1.0"
+description = "Filesystem & Disk Manager for the Ubuntu Administration Center"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+which = "6"
+
+[[bin]]
+name = "fsmanager"
+path = "src/main.rs"
