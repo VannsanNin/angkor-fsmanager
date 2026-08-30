@@ -1,7 +1,7 @@
 [package]
 name = "fsmanager"
 version = "0.1.0"
-description = "Filesystem & Disk Manager for the Ubuntu Administration Center"
+description = "Angkor Flash Manager — mount, format, and manage your USB flash drives and disks"
 edition = "2021"
 
 [build-dependencies]

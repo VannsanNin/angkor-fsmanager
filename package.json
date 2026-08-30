@@ -2,7 +2,7 @@
   "name": "fsmanager",
   "private": true,
   "version": "0.1.0",
-  "description": "Filesystem & Disk Manager — a module of the Ubuntu Administration Center",
+  "description": "Angkor Flash Manager — mount, format, and manage your USB flash drives and disks",
   "type": "module",
   "scripts": {
     "dev": "vite",
